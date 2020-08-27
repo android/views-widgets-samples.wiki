@@ -1,0 +1,1 @@
+This wiki is a place to put assets for README.md files to avoid checking in large gifs to the repository.
